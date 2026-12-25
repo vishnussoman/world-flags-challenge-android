@@ -15,7 +15,7 @@ import { Capacitor } from '@capacitor/core';
  * - false: Uses Google's official Test Ad Unit IDs (safe for development & testing)
  * - true:  Uses your live AdMob Ad Unit IDs below for Google Play Store release
  */
-export const IS_PRODUCTION_ADS = false;
+export const IS_PRODUCTION_ADS = true;
 
 /**
  * Show a full-screen interstitial ad after every N completed quiz rounds.
@@ -31,9 +31,9 @@ const TEST_AD_IDS = {
 
 // Paste your live Android Ad Unit IDs from https://admob.google.com before setting IS_PRODUCTION_ADS = true
 const LIVE_AD_IDS = {
-  bannerAdId: 'ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX',
-  interstitialAdId: 'ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX',
-  rewardedAdId: 'ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX',
+  bannerAdId: 'ca-app-pub-2378469547278775/5680334838',
+  interstitialAdId: 'ca-app-pub-2378469547278775/2117503505',
+  rewardedAdId: 'ca-app-pub-2378469547278775/6363549475',
 };
 
 export const AD_CONFIG = IS_PRODUCTION_ADS ? LIVE_AD_IDS : TEST_AD_IDS;
